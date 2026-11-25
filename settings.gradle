@@ -1,0 +1,38 @@
+pluginManagement {
+    repositories {
+		maven {
+			name = 'Fabric'
+			url = 'https://maven.fabricmc.net/'
+		}
+        maven { url = 'https://maven.minecraftforge.net/' }
+		mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+plugins {
+    id("dev.kikugie.stonecutter").version "0.10"
+}
+
+rootProject.name = 'Hextoration'
+
+include('common', 'fabric', 'forge', 'neoforge')
+project(":common").projectDir.mkdirs()
+project(":fabric").projectDir.mkdirs()
+project(":forge").projectDir.mkdirs()
+project(":neoforge").projectDir.mkdirs()
+
+stonecutter {
+    // Enable Groovy DSL, as Stonecutter uses Kotlin by default
+    kotlinController = false
+    centralScript = "build.gradle"
+
+    // Configuration goes here
+    create(rootProject) {
+        versions '1.20.1', '1.21.1'
+        branch('common') { versions '1.20.1', '1.21.1' }
+        branch('fabric') { versions '1.20.1', '1.21.1' }
+        branch('forge') { versions '1.20.1' }
+        branch('neoforge') { versions '1.21.1' }
+    }
+}

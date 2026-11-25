@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "hextoration",
+	"version": "${version}",
+	"name": "Hextoration",
+	"description": "Restore your world, reconstruct your dead pets, information is never destroyed!",
+	"authors": [
+		"Luxof"
+	],
+	"contact": {
+		"sources": "https://github.com/Real-Luxof/hextoration"
+	},
+	"license": "MIT",
+	"icon": "assets/hextoration/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.luxof.hextoration.Hextoration"
+		]
+	},
+	"mixins": [
+		"hextoration.mixins.json"
+	],
+	"depends": {
+		"java": ">=17",
+		"fabricloader": ">=0.19.2",
+		"fabric-api": "*",
+		"minecraft": "~1.20.1",
+		"hexcasting": ">=0.11.4"
+	}
+}

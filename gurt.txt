@@ -1,0 +1,2 @@
+restore blocks broken by Break Block, maybe manually by a player, and explosions with a "reverse-explosion" and a "reverse-break block" that consume the block from your inventory (does not restore block entity data)
+revive deceased mobs
