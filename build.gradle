@@ -105,7 +105,7 @@ processResources {
         description: project.description
     ]
     
-    filesMatching(["*.mixins.json", "mods.toml", "fabric.mod.json"]) {
+    filesMatching(["*.mixins.json", "mods.toml", "neoforge.mods.toml", "fabric.mod.json"]) {
         expand props
     }
 }

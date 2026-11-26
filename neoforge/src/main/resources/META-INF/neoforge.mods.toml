@@ -1,0 +1,46 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+#issueTrackerURL = "https://github.com/Real-Luxof/hextoration/issues"
+license = "MIT"
+
+[[mods]]
+modId = "hextoration"
+version = "${version}"
+displayName = "Hextoration"
+authors = "Luxof (porter)"
+description = '''
+${description}
+''' 
+iconFile = "assets/hextoration/icon.png"
+# logoFile = "assets/hextoration/icon.png"
+
+[[dependencies.hextoration]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.hextoration]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.hextoration]]
+modId = "architectury"
+type = "required"
+versionRange = "[13.0.11,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.hextoration]]
+modId = "hexcasting"
+type = "required"
+versionRange = "[0.12.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[mixins]]
+config = "hextoration.mixins.json"

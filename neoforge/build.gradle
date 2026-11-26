@@ -1,0 +1,20 @@
+plugins {
+	id 'org.relativitymc.neo-loom-remap' version '1.18-SNAPSHOT'
+}
+
+repositories {
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${sc.current.version}"
+	forgeUserdev "net.neoforged:neoforge:${project.neoforge_version}:userdev"
+	mappings loom.layered {
+		it.mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+		it.mappings "dev.architectury:yarn-mappings-patch-neoforge:1.21+build.4"
+	}
+	// or mappings loom.officialMojangMappings()
+}
+
+remapJar {
+	atAccessWideners.add("modid.accesswidener")
+}

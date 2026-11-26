@@ -1,6 +1,6 @@
 modLoader = "javafml"
 loaderVersion = "[47,)"
-#issueTrackerURL = ""
+#issueTrackerURL = "https://github.com/Real-Luxof/hextoration/issues"
 license = "MIT"
 
 [[mods]]

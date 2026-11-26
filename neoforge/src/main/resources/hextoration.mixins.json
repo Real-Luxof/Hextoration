@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "com.luxof.hextoration.mixin",
+	"compatibilityLevel": "JAVA_${javaLanguageNum}",
+	"mixins": [
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
