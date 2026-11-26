@@ -1,4 +1,5 @@
 plugins {
+	id 'dev.kikugie.stonecutter'
 	id 'org.relativitymc.neo-loom-remap' version '1.18-SNAPSHOT'
     id 'maven-publish'
 }
@@ -12,6 +13,7 @@ dependencies {
 	forgeUserdev "net.minecraftforge:forge:${project.neoforge_version}:userdev"
     mappings "net.fabricmc:yarn:$yarn_mappings:v2"
     // or mappings loom.officialMojangMappings()
+	implementation project(path: ":common:${sc.current.version}", configuration: "namedElements")
 
     implementation("thedarkcolour:kotlinforforge:$kotlin_for_forge_version")
     modImplementation("top.theillusivec4.caelus:caelus-forge:$caelus_version")
