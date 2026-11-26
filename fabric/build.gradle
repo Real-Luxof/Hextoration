@@ -20,6 +20,7 @@ repositories {
 }
 
 dependencies {
+	minecraft "com.mojang:minecraft:$sc.current.version"
 	// To change the versions see the gradle.properties file
 	//mappings loom.officialMojangMappings()
 	mappings "net.fabricmc:yarn:$yarn_mappings:v2"
@@ -35,7 +36,7 @@ dependencies {
 	modImplementation("dev.onyxstudios.cardinal-components-api:cardinal-components-item:$cca_version")
 	modImplementation("dev.onyxstudios.cardinal-components-api:cardinal-components-block:$cca_version")
 
-    if (sc.eval(sc.current.version, "==1.20.1")) {
+    if (sc.current.version == "1.20.1") {
         modApi "me.shedaniel.cloth:cloth-config-fabric:$cloth_config_version"
         modLocalRuntime "io.github.tropheusj:serialization-hooks:0.4.99999"
     }

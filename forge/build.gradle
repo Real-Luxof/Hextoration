@@ -1,17 +1,20 @@
 plugins {
 	id 'dev.kikugie.stonecutter'
-	id 'org.relativitymc.neo-loom-remap' version '1.18-SNAPSHOT'
+	id 'org.relativitymc.neo-loom-remap' version "$neo_loom_version"
     id 'maven-publish'
 }
 
 repositories {
 	maven { url = "https://repo.codemc.io/repository/relativitymc/" }
     maven { url = "https://maven.minecraftforge.net/" }
+	maven { url = "https://maven.theillusivec4.top/" }
 }
 
 dependencies {
-	forgeUserdev "net.minecraftforge:forge:${project.neoforge_version}:userdev"
-    mappings "net.fabricmc:yarn:$yarn_mappings:v2"
+	minecraft "com.mojang:minecraft:$sc.current.version"
+	forgeUserdev "net.minecraftforge:forge:${project.forge_version}:userdev"
+    //mappings "net.fabricmc:yarn:$yarn_mappings:v2"
+	mappings rootProject.files("forge/mappings/mappings.zip")
     // or mappings loom.officialMojangMappings()
 	implementation project(path: ":common:${sc.current.version}", configuration: "namedElements")
 
@@ -23,11 +26,12 @@ remapJar {
 	atAccessWideners.add("modid.accesswidener")
 }
 
-loom {
+///loom {
     // neo-loom provides official <-> srg <-> intermediary mappings. how nice of them.
-	useIntermediateMappings = true
-	intermediaryUrl = 'https://repo.codemc.io/repository/relativitymc/org/relativitymc/intermediary/%1$s/intermediary-%1$s-v2.jar'
-}
+	// too bad it doesn't fucking work
+//	useIntermediateMappings = true
+//	intermediaryUrl = 'https://repo.codemc.io/repository/relativitymc/org/relativitymc/intermediary/%1$s/intermediary-%1$s-v2.jar'
+//}
 
 // configure the maven publication
 publishing {

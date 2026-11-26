@@ -1,11 +1,12 @@
 plugins {
 	id 'dev.kikugie.stonecutter'
-	id 'org.relativitymc.neo-loom-remap' version '1.18-SNAPSHOT'
+	id 'org.relativitymc.neo-loom-remap' version "$neo_loom_version"
     id 'maven-publish'
 }
 
 repositories {
 	maven { url = "https://repo.codemc.io/repository/relativitymc/" }
+	maven { url = "https://maven.theillusivec4.top/" }
 }
 
 dependencies {

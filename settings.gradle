@@ -32,10 +32,22 @@ stonecutter {
 
     // Configuration goes here
     create(rootProject) {
-        versions '1.20.1', '1.21.1'
         branch('common') { versions '1.20.1', '1.21.1' }
         branch('fabric') { versions '1.20.1', '1.21.1' }
         branch('forge') { versions '1.20.1' }
         branch('neoforge') { versions '1.21.1' }
     }
+}
+
+gradle.beforeProject { project ->
+    if (project.path == ":") return
+
+    def props = new Properties()
+    def propsFile = new File("versions/$project.name/gradle.properties")
+    if (propsFile.exists()) {
+        propsFile.withInputStream { props.load(it) }
+        props.each { k, v -> project.ext.set(k.toString(), v) }
+    }
+
+    project.apply from: new File(settingsDir, 'build.gradle')
 }
