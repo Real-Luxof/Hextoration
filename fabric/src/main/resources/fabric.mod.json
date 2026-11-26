@@ -3,7 +3,7 @@
 	"id": "hextoration",
 	"version": "${version}",
 	"name": "Hextoration",
-	"description": "Restore your world, reconstruct your dead pets, information is never destroyed!",
+	"description": "${description}",
 	"authors": [
 		"Luxof"
 	],
