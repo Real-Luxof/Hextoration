@@ -8,6 +8,7 @@ repositories {
 	maven { url = "https://repo.codemc.io/repository/relativitymc/" }
     maven { url = "https://maven.minecraftforge.net/" }
 	maven { url = "https://maven.theillusivec4.top/" }
+	maven { url = "https://thedarkcolour.github.io/KotlinForForge/" }
 }
 
 dependencies {
@@ -16,15 +17,14 @@ dependencies {
     //mappings "net.fabricmc:yarn:$yarn_mappings:v2"
 	mappings rootProject.files("forge/mappings/mappings.zip")
     // or mappings loom.officialMojangMappings()
-	implementation project(path: ":common:${sc.current.version}", configuration: "namedElements")
 
     implementation("thedarkcolour:kotlinforforge:$kotlin_for_forge_version")
     modImplementation("top.theillusivec4.caelus:caelus-forge:$caelus_version")
 }
 
-remapJar {
+/*remapJar {
 	atAccessWideners.add("modid.accesswidener")
-}
+}*/
 
 ///loom {
     // neo-loom provides official <-> srg <-> intermediary mappings. how nice of them.

@@ -49,5 +49,5 @@ gradle.beforeProject { project ->
         props.each { k, v -> project.ext.set(k.toString(), v) }
     }
 
-    project.apply from: new File(settingsDir, 'build.gradle')
+    project.apply from: new File(settingsDir, 'shared.gradle')
 }

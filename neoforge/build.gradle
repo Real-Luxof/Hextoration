@@ -17,14 +17,13 @@ dependencies {
 		it.mappings "dev.architectury:yarn-mappings-patch-neoforge:1.21+build.4"
 	}
 	// or mappings loom.officialMojangMappings()
-	implementation project(path: ":common:${sc.current.version}", configuration: "namedElements")
 
     modImplementation("com.illusivesoulworks.caelus:caelus-neoforge:$caelus_version+$sc.current.version")
 }
 
-remapJar {
+/*remapJar {
 	atAccessWideners.add("modid.accesswidener")
-}
+}*/
 
 // configure the maven publication
 publishing {
