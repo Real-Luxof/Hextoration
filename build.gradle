@@ -1,5 +1,0 @@
-plugins {
-	id 'dev.kikugie.stonecutter'
-	id 'net.fabricmc.fabric-loom-remap' version "$loom_version" apply false
-	id 'org.relativitymc.neo-loom-remap' version "$neo_loom_version" apply false
-}
