@@ -1,3 +1,6 @@
 {
-    "java.configuration.updateBuildConfiguration": "interactive"
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "java.completion.favoriteStaticMembers": [
+        "com.luxof.hextoration.Hextoration.*"
+    ]
 }
