@@ -1,0 +1,86 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "node-terminal",
+            "name": "Refresh active project (fix Stonecutter comments)",
+            "request": "launch",
+            "command": "gradlew \"Refresh active project\"; exit"
+        },
+        {
+            "type": "node-terminal",
+            "name": "Reset active project (use before commit)",
+            "request": "launch",
+            "command": "gradlew \"Reset active project\"; exit"
+        },
+        {
+            "type": "node-terminal",
+            "name": "Switch active project to 1.20.1",
+            "request": "launch",
+            "command": "gradlew \"Set active project to 1.20.1\"; exit"
+        },
+        {
+            "type": "node-terminal",
+            "name": "Switch active project to 1.21.1",
+            "request": "launch",
+            "command": "gradlew \"Set active project to 1.21.1\"; exit"
+        },
+        {
+            "type": "node-terminal",
+            "name": "Build all subprojects",
+            "request": "launch",
+            "command": "gradlew build; exit"
+        },
+        {
+            "type": "node-terminal",
+            "name": "Run Client (Fabric 1.20.1)",
+            "request": "launch",
+            "command": "gradlew :fabric:1.20.1:runClient; exit"
+        },
+        {
+            "type": "node-terminal",
+            "name": "Run Client (Fabric 1.21.1)",
+            "request": "launch",
+            "command": "gradlew :fabric:1.21.1:runClient; exit"
+        },
+        {
+            "type": "node-terminal",
+            "name": "Run Client (Forge 1.20.1)",
+            "request": "launch",
+            "command": "gradlew :forge:1.20.1:runClient; exit"
+        },
+        {
+            "type": "node-terminal",
+            "name": "Run Client (NeoForge 1.21.1)",
+            "request": "launch",
+            "command": "gradlew :neoforge:1.21.1:runClient; exit"
+        },
+        {
+            "type": "node-terminal",
+            "name": "Run Server (Fabric 1.20.1)",
+            "request": "launch",
+            "command": "gradlew :fabric:1.20.1:runServer; exit"
+        },
+        {
+            "type": "node-terminal",
+            "name": "Run Server (Fabric 1.21.1)",
+            "request": "launch",
+            "command": "gradlew :fabric:1.21.1:runServer; exit"
+        },
+        {
+            "type": "node-terminal",
+            "name": "Run Server (Forge 1.20.1)",
+            "request": "launch",
+            "command": "gradlew :forge:1.20.1:runServer; exit"
+        },
+        {
+            "type": "node-terminal",
+            "name": "Run Server (NeoForge 1.21.1)",
+            "request": "launch",
+            "command": "gradlew :neoforge:1.21.1:runServer; exit"
+        }
+    ]
+}

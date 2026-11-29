@@ -1,0 +1,73 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Refresh active project (fix Stonecutter comments)",
+            "type": "shell",
+            "command": "./gradlew \"Refresh active project\"",
+            "windows": {
+                "command": "gradlew \"Refresh active project\""
+            },
+            "group": "none",
+            "presentation": {
+                "echo": false,
+                "reveal": "silent",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": true
+            }
+        },
+        {
+            "label": "Reset active project (use before commit)",
+            "type": "shell",
+            "command": "./gradlew \"Reset active project\"",
+            "windows": {
+                "command": "gradlew \"Reset active project\""
+            },
+            "group": "none",
+            "presentation": {
+                "echo": false,
+                "reveal": "silent",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": true
+            }
+        },
+        {
+            "label": "Switch active version to 1.20.1",
+            "type": "shell",
+            "command": "./gradlew \"Set active project to 1.20.1\"",
+            "windows": {
+                "command": "gradlew \"Set active project to 1.20.1\""
+            },
+            "group": "none",
+            "presentation": {
+                "echo": false,
+                "reveal": "silent",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": true
+            }
+        },
+        {
+            "label": "Switch active version to 1.21.1",
+            "type": "shell",
+            "command": "./gradlew \"Set active project to 1.21.1\"",
+            "windows": {
+                "command": "gradlew \"Set active project to 1.21.1\""
+            },
+            "group": "none",
+            "presentation": {
+                "echo": false,
+                "reveal": "silent",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": true
+            }
+        }
+    ]
+}

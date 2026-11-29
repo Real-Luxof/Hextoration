@@ -106,12 +106,15 @@ subprojects {
             duplicatesStrategy = DuplicatesStrategy.EXCLUDE
         }
 
+        def subproject = project.path.split(":")[1]
         remapJar {
-            archiveBaseName = "hextoration-$modloader"
+            destinationDirectory = rootProject.layout.buildDirectory.dir("libs")
+            archiveBaseName = "hextoration-$subproject"
         }
 
         remapSourcesJar {
-            archiveBaseName = "hextoration-$modloader"
+            destinationDirectory = rootProject.layout.buildDirectory.dir("libs")
+            archiveBaseName = "hextoration-$subproject"
         }
 
         if (!project.path.startsWith(":common")) {
